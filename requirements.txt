@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+joblib
+scikit-fuzzy
+colorama
+lz4
